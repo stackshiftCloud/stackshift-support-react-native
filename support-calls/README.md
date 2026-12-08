@@ -2,6 +2,13 @@
 
 In-app voice calls for [`@stackshift-cloud/support-react-native`](https://www.npmjs.com/package/@stackshift-cloud/support-react-native). This package bridges the native Stackshift Support call engines: the `StackshiftSupportCalls` CocoaPod on iOS and `cloud.stackshift:support-calls` on Android. It autolinks.
 
+Add these two lines to the top of `ios/Podfile` (the iOS call engine is served from the StackShift spec repo):
+
+```ruby
+source 'https://github.com/stackshiftCloud/stackshift-podspecs.git'
+source 'https://cdn.cocoapods.org/'
+```
+
 ```sh
 npm install @stackshift-cloud/support-react-native @stackshift-cloud/support-calls
 cd ios && pod install
