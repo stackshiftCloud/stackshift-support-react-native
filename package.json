@@ -1,0 +1,62 @@
+{
+  "name": "@stackshift-cloud/support-react-native",
+  "version": "0.1.0",
+  "description": "Stackshift Support customer messaging, help and calls SDK for React Native.",
+  "license": "MIT",
+  "author": "Stackshift Cloud Limited",
+  "homepage": "https://stackshift.cloud",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stackshiftCloud/stackshift-support-react-native.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stackshiftCloud/stackshift-support-react-native/issues"
+  },
+  "keywords": [
+    "stackshift",
+    "support",
+    "customer-support",
+    "chat",
+    "react-native"
+  ],
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "react-native": "src/index.tsx",
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.76",
+    "react-native-keychain": "10.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react-native-keychain": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.9.3",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-keychain": "10.0.0",
+    "tsx": "^4.20.6",
+    "@types/node": "^24.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-test-module-mocks --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@react-native-documents/picker": "^10.1.7",
+    "react-native-file-access": "^3.2.0",
+    "base64-js": "^1.5.1",
+    "react-native-safe-area-context": "^5.6.2",
+    "react-native-audio-api": "^1.0.2"
+  },
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  }
+}

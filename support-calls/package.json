@@ -1,0 +1,50 @@
+{
+  "name": "@stackshift-cloud/support-calls",
+  "version": "0.1.0",
+  "description": "Native in-app call engine bridge for @stackshift-cloud/support-react-native.",
+  "license": "MIT",
+  "author": "Stackshift Cloud Limited",
+  "homepage": "https://stackshift.cloud",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stackshiftCloud/stackshift-support-react-native.git",
+    "directory": "support-calls"
+  },
+  "bugs": {
+    "url": "https://github.com/stackshiftCloud/stackshift-support-react-native/issues"
+  },
+  "keywords": [
+    "stackshift",
+    "support",
+    "calls",
+    "voip",
+    "react-native"
+  ],
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "react-native": "src/index.ts",
+  "type": "module",
+  "files": [
+    "src",
+    "ios",
+    "android",
+    "StackshiftSupportCallsReactNative.podspec",
+    "react-native.config.cjs"
+  ],
+  "peerDependencies": {
+    "react-native": ">=0.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-test-module-mocks --test tests/*.test.ts"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
